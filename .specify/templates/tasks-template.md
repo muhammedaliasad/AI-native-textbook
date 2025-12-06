@@ -48,9 +48,9 @@ description: "Task list template for feature implementation"
 
 **Purpose**: Project initialization and basic structure
 
-- [ ] T001 Create project structure per implementation plan
-- [ ] T002 Initialize [language] project with [framework] dependencies
-- [ ] T003 [P] Configure linting and formatting tools
+- [ ] T001 Create project structure per implementation plan following monorepo with /book, /backend, /agents, /skills
+- [ ] T002 Initialize [language] project with [framework] dependencies using TypeScript for Docusaurus, Python for FastAPI/agents
+- [ ] T003 [P] Configure linting and formatting tools for deterministic, readable code
 
 ---
 
@@ -62,11 +62,11 @@ description: "Task list template for feature implementation"
 
 Examples of foundational tasks (adjust based on your project):
 
-- [ ] T004 Setup database schema and migrations framework
-- [ ] T005 [P] Implement authentication/authorization framework
-- [ ] T006 [P] Setup API routing and middleware structure
-- [ ] T007 Create base models/entities that all stories depend on
-- [ ] T008 Configure error handling and logging infrastructure
+- [ ] T004 Setup database schema and migrations framework with normalized schema and consistent migrations
+- [ ] T005 [P] Implement authentication/authorization framework using Better-Auth with JWT/session tokens
+- [ ] T006 [P] Setup API routing and middleware structure following REST standards
+- [ ] T007 Create base models/entities that all stories depend on using Pydantic schemas
+- [ ] T008 Configure error handling and logging infrastructure with async support
 - [ ] T009 Setup environment configuration management
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
@@ -150,11 +150,12 @@ Examples of foundational tasks (adjust based on your project):
 
 **Purpose**: Improvements that affect multiple user stories
 
-- [ ] TXXX [P] Documentation updates in docs/
-- [ ] TXXX Code cleanup and refactoring
-- [ ] TXXX Performance optimization across all stories
+- [ ] TXXX [P] Documentation updates in docs/ including README.md for each component
+- [ ] TXXX Code cleanup and refactoring for deterministic, modular, readable code
+- [ ] TXXX Performance optimization across all stories to meet latency targets ≤ 1.5s
 - [ ] TXXX [P] Additional unit tests (if requested) in tests/unit/
-- [ ] TXXX Security hardening
+- [ ] TXXX Security hardening to ensure sensitive data stored only in Postgres/Qdrant
+- [ ] TXXX Generate ADR if significant architectural decisions were made during implementation
 - [ ] TXXX Run quickstart.md validation
 
 ---

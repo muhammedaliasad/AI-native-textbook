@@ -31,7 +31,13 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+Constitution requires:
+- Specification-Driven Development: Feature must have clear spec, plan, and tasks before implementation
+- Quality Standards: Implementation must be deterministic, modular, readable, with manual review of AI-generated code
+- Architecture Standards: Implementation must follow monorepo structure with separation of concerns
+- Documentation: Component must include README.md, ADR if significant decisions made, and prompt history via PHR
+- Security: JWT/session tokens via Better-Auth, sensitive data stored only in Postgres/Qdrant
+- Coding: Use TypeScript for Docusaurus, Python for FastAPI/agents, Pydantic schemas, async everywhere
 
 ## Project Structure
 

@@ -84,11 +84,11 @@
 
 ### Functional Requirements
 
-- **FR-001**: System MUST [specific capability, e.g., "allow users to create accounts"]
-- **FR-002**: System MUST [specific capability, e.g., "validate email addresses"]  
-- **FR-003**: Users MUST be able to [key interaction, e.g., "reset their password"]
-- **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
-- **FR-005**: System MUST [behavior, e.g., "log all security events"]
+- **FR-001**: System MUST follow Specification-Driven Development with clear spec, plan, and tasks before implementation
+- **FR-002**: System MUST implement deterministic, modular, and readable code
+- **FR-003**: System MUST manually review all AI-generated code before merging
+- **FR-004**: System MUST follow security standards using JWT/session tokens via Better-Auth
+- **FR-005**: System MUST store sensitive data only in Postgres or Qdrant, not in client
 
 *Example of marking unclear requirements:*
 
@@ -97,8 +97,8 @@
 
 ### Key Entities *(include if feature involves data)*
 
-- **[Entity 1]**: [What it represents, key attributes without implementation]
-- **[Entity 2]**: [What it represents, relationships to other entities]
+- **[Entity 1]**: [What it represents, key attributes without implementation, following data normalization standards]
+- **[Entity 2]**: [What it represents, relationships to other entities, following data normalization standards]
 
 ## Success Criteria *(mandatory)*
 

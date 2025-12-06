@@ -208,3 +208,10 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- TypeScript 5, Python 3.11 + Docusaurus, FastAPI, OpenAI/ChatKit SDKs, Neon Postgres, Qdrant, Better-Auth, Claude Subagents (001-ai-book-rag-chatbot)
+- Neon Postgres (relational), Qdrant Cloud (vector DB) (001-ai-book-rag-chatbot)
+
+## Recent Changes
+- 001-ai-book-rag-chatbot: Added TypeScript 5, Python 3.11 + Docusaurus, FastAPI, OpenAI/ChatKit SDKs, Neon Postgres, Qdrant, Better-Auth, Claude Subagents

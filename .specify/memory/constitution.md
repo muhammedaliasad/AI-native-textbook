@@ -1,55 +1,42 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+SYNC IMPACT REPORT
+Version change: N/A → 1.0.0
+Modified principles: N/A (new constitution)
+Added sections: All principles and sections added
+Removed sections: N/A
+Templates requiring updates: ✅ updated - .specify/templates/plan-template.md, .specify/templates/spec-template.md, .specify/templates/tasks-template.md
+Follow-up TODOs: None
+-->
+
+# AI-Native Unified Book + RAG Chatbot Platform Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Specification-Driven Development (SDD)
+All development must follow Specification-Driven Development methodology. No code is written without a clear spec, plan, and task. This ensures that every feature is well-defined before implementation, reducing ambiguity and rework.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Quality Standards
+All generated code must be deterministic, modular, and readable. All AI-generated code must be reviewed manually before merging. Quality includes: Docusaurus pages clean, responsive, and accessible; Chatbot must meet latency target ≤ 1.5s average for indexed lookups; Backend APIs follow REST standards; Database schema normalized and migrations consistent.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Architecture Standards
+Monorepo using /book, /backend, /agents, /skills. Strong separation of concerns: Frontend (Docusaurus), Backend (FastAPI), Vector DB (Qdrant), RDBMS (Neon Postgres), Agents & Skills (OpenAI Agents, Claude Subagents). This ensures maintainability and clear boundaries between system components.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Documentation Rules
+Every component must have a README.md. ADR files generated using /sp.adr. Prompt history captured via /sp.phr. This ensures knowledge is preserved and accessible to all team members.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Security Standards
+Security: JWT or session tokens via Better-Auth. Sensitive data stored only in Postgres / Qdrant, not in client. This ensures data protection and secure user authentication.
 
-### [PRINCIPLE_6_NAME]
+### Coding Guidelines
+Use TypeScript for Docusaurus custom components. Use Python for FastAPI, agent logic, ingestion pipelines. Use Pydantic for schemas. Use async everywhere. This ensures consistency and leverages the strengths of each language appropriately.
 
+## Technology Stack
+Primary Tools: Qwen Code, Spec-Kit Plus, Docusaurus, GitHub Pages, FastAPI, OpenAI Agents/ChatKit SDKs, Neon Serverless Postgres, Qdrant Cloud, Better-Auth. All implementations must leverage these technologies as specified.
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+Development follows the Spec-Kit Plus methodology with specification, planning, and task creation phases. All code changes must have an associated task. Code reviews are mandatory for all pull requests. Continuous integration ensures code quality and system stability.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution supersedes all other development practices. Amendments require documentation, approval from project maintainers, and a migration plan if needed. All PRs/reviews must verify compliance with these principles.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-06 | **Last Amended**: 2025-12-06
